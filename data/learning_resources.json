@@ -1,0 +1,64 @@
+
+{
+    "numpy": [
+        {
+            "name": "NumPy Tutorial",
+            "platform": "GeeksforGeeks",
+            "type": "Tutorial",
+            "url": "https://www.geeksforgeeks.org/python/numpy-tutorial/"
+        },
+        {
+            "name": "NumPy Beginner Guide",
+            "platform": "W3Schools",
+            "type": "Tutorial",
+            "url": "https://www.w3schools.com/python/numpy/"
+        }
+    ],
+    "scikit-learn": [
+        {
+            "name": "Scikit-learn Getting Started",
+            "platform": "Official Documentation",
+            "type": "Documentation",
+            "url": "https://scikit-learn.org/stable/getting_started.html"
+        }
+    ],
+    "deep learning": [
+        {
+            "name": "Deep Learning Specialization Resources",
+            "platform": "DeepLearning.AI",
+            "type": "Course",
+            "url": "https://www.deeplearning.ai/courses/deep-learning-specialization/"
+        }
+    ],
+    "tensorflow": [
+        {
+            "name": "TensorFlow Tutorials",
+            "platform": "Official Documentation",
+            "type": "Tutorial",
+            "url": "https://www.tensorflow.org/tutorials"
+        }
+    ],
+    "pytorch": [
+        {
+            "name": "PyTorch Learn the Basics",
+            "platform": "Official Documentation",
+            "type": "Tutorial",
+            "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+        }
+    ],
+    "statistics": [
+        {
+            "name": "Statistics Tutorial",
+            "platform": "GeeksforGeeks",
+            "type": "Tutorial",
+            "url": "https://www.geeksforgeeks.org/maths/statistics/"
+        },
+        {
+            "name": "Statistics and Probability",
+            "platform": "Khan Academy",
+            "type": "Course",
+            "url": "https://www.khanacademy.org/math/statistics-probability"
+        }
+    ]
+}
+
